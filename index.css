@@ -1,0 +1,91 @@
+@media screen and (min-width:768px)  {
+    
+#beauty{
+    letter-spacing: 10px;
+    font-size: 5rem;
+    text-align: center;
+}
+
+  
+}
+@media screen and (max-width:426px)  {
+    
+#beauty{
+    font-size: 2.5rem;
+    text-align: center;
+}
+/* .card{
+    width: 0;
+    margin-top: 2rem;
+} */
+}
+
+.bgshowfirst{
+    
+    margin: auto !important;
+}
+.bcimg{
+    background-image: url(img2.avif);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    
+    /* width: 50%; */
+}
+.i1{
+    background-image: url(p2.jpeg);
+    height: 300px;
+    background-size: cover;
+}
+.i2{
+    background-image: url(p2img1.avif);
+    height: 300px;
+    background-size: cover;
+}
+.i3{
+    background-image: url(p2img2.avif);
+    height: 300px;
+    background-size: cover;
+}
+.i4{
+    background-image: url(p2.jpeg);
+    height: 300px;
+    background-size: cover;
+}
+.p1{
+    background-image: url(p2img3.avif);
+    height: 300px;
+    background-size: cover;
+}
+.p2{
+    background-image: url(p2img4.avif);
+    height: 300px;
+    background-size: cover;
+}
+.p3{
+    background-image: url(p2.jpeg);
+    height: 300px;
+    background-size: cover;
+}
+.p4{
+    background-image: url(p2img5.avif);
+    height: 300px;
+    background-size: cover;
+}
+.p3img{
+    background-image: url(p3img.webp);
+    height: 400px;
+    /* width: 60%; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* margin: auto; */
+}
+
+    /* .myform{
+      background-image: url(p4img.avif);
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      padding: 60px 0;
+      min-height: 100vh;
+    } */
